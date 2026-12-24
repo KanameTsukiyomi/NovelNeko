@@ -1,0 +1,6 @@
+*.exe
+*.zip
+*.log
+__pycache__/
+data/
+browser_profile/
