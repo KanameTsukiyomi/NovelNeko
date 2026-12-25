@@ -10,6 +10,12 @@ Descarga la última versión desde la sección de **[Releases](https://github.co
 
 - **`NovelNeko.exe`** — Ejecutable único para Windows 10/11 (no requiere instalar Python).
 - **`LEEME.txt`** — Guía rápida de uso.
+- **`Tutorial_NovelNeko_ES.mp4`** — Vídeo tutorial paso a paso en español (`2:31`, narración y subtítulos).
+
+## Vídeo tutorial (Español)
+
+Puedes descargar el tutorial paso a paso directamente desde el Release:  
+**[Descargar Tutorial_NovelNeko_ES.mp4](https://github.com/KanameTsukiyomi/NovelNeko/releases/download/v1.0.0/Tutorial_NovelNeko_ES.mp4)**
 
 ## Características principales
 
